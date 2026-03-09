@@ -1,0 +1,334 @@
+/* ============================================
+   Flight Reservation System - Buttons Stylesheet
+   ============================================ */
+
+/* ---------- Base Button ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: 0.625rem 1.25rem;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  font-family: inherit;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+.btn:focus {
+  outline: none;
+}
+
+.btn:disabled,
+.btn.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ---------- Button Sizes ---------- */
+.btn-sm {
+  padding: 0.375rem 0.875rem;
+  font-size: var(--font-size-xs);
+}
+
+.btn-lg {
+  padding: 0.875rem 1.75rem;
+  font-size: var(--font-size-base);
+}
+
+.btn-xl {
+  padding: 1rem 2rem;
+  font-size: var(--font-size-lg);
+}
+
+/* ---------- Primary Button ---------- */
+.btn-primary {
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+  text-decoration: none;
+  color: var(--color-white);
+}
+
+.btn-primary:focus {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.35);
+}
+
+.btn-primary:active {
+  background-color: #1e3a8a;
+}
+
+/* ---------- Secondary Button ---------- */
+.btn-secondary {
+  color: var(--color-gray-700);
+  background-color: var(--color-white);
+  border-color: var(--color-gray-300);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-gray-100);
+  border-color: var(--color-gray-400);
+  text-decoration: none;
+  color: var(--color-gray-800);
+}
+
+.btn-secondary:focus {
+  box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.2);
+}
+
+/* ---------- Success Button ---------- */
+.btn-success {
+  color: var(--color-white);
+  background-color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.btn-success:hover {
+  background-color: var(--color-success-dark);
+  border-color: var(--color-success-dark);
+  text-decoration: none;
+  color: var(--color-white);
+}
+
+.btn-success:focus {
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.35);
+}
+
+/* ---------- Danger Button ---------- */
+.btn-danger {
+  color: var(--color-white);
+  background-color: var(--color-danger);
+  border-color: var(--color-danger);
+}
+
+.btn-danger:hover {
+  background-color: var(--color-danger-dark);
+  border-color: var(--color-danger-dark);
+  text-decoration: none;
+  color: var(--color-white);
+}
+
+.btn-danger:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.35);
+}
+
+/* ---------- Warning Button ---------- */
+.btn-warning {
+  color: var(--color-gray-900);
+  background-color: var(--color-warning);
+  border-color: var(--color-warning);
+}
+
+.btn-warning:hover {
+  background-color: #d97706;
+  border-color: #d97706;
+  text-decoration: none;
+}
+
+.btn-warning:focus {
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+}
+
+/* ---------- Outline Buttons ---------- */
+.btn-outline-primary {
+  color: var(--color-primary);
+  background-color: transparent;
+  border-color: var(--color-primary);
+}
+
+.btn-outline-primary:hover {
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  text-decoration: none;
+}
+
+.btn-outline-secondary {
+  color: var(--color-gray-600);
+  background-color: transparent;
+  border-color: var(--color-gray-400);
+}
+
+.btn-outline-secondary:hover {
+  color: var(--color-gray-800);
+  background-color: var(--color-gray-100);
+  text-decoration: none;
+}
+
+.btn-outline-danger {
+  color: var(--color-danger);
+  background-color: transparent;
+  border-color: var(--color-danger);
+}
+
+.btn-outline-danger:hover {
+  color: var(--color-white);
+  background-color: var(--color-danger);
+  text-decoration: none;
+}
+
+.btn-outline-success {
+  color: var(--color-success);
+  background-color: transparent;
+  border-color: var(--color-success);
+}
+
+.btn-outline-success:hover {
+  color: var(--color-white);
+  background-color: var(--color-success);
+  text-decoration: none;
+}
+
+/* ---------- Ghost/Link Button ---------- */
+.btn-link {
+  color: var(--color-primary);
+  background-color: transparent;
+  border-color: transparent;
+  text-decoration: none;
+}
+
+.btn-link:hover {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}
+
+.btn-ghost {
+  color: var(--color-gray-600);
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.btn-ghost:hover {
+  background-color: var(--color-gray-100);
+  color: var(--color-gray-800);
+  text-decoration: none;
+}
+
+/* ---------- Block Button ---------- */
+.btn-block {
+  display: flex;
+  width: 100%;
+}
+
+/* ---------- Button Groups ---------- */
+.btn-group {
+  display: inline-flex;
+}
+
+.btn-group .btn {
+  border-radius: 0;
+}
+
+.btn-group .btn:first-child {
+  border-top-left-radius: var(--radius-md);
+  border-bottom-left-radius: var(--radius-md);
+}
+
+.btn-group .btn:last-child {
+  border-top-right-radius: var(--radius-md);
+  border-bottom-right-radius: var(--radius-md);
+}
+
+.btn-group .btn:not(:last-child) {
+  border-right-width: 0;
+}
+
+.btn-group .btn:hover {
+  z-index: 1;
+}
+
+/* ---------- Icon Buttons ---------- */
+.btn-icon {
+  padding: 0.625rem;
+  line-height: 1;
+}
+
+.btn-icon.btn-sm {
+  padding: 0.5rem;
+}
+
+.btn-icon.btn-lg {
+  padding: 0.875rem;
+}
+
+/* ---------- Loading State ---------- */
+.btn-loading {
+  position: relative;
+  color: transparent !important;
+  pointer-events: none;
+}
+
+.btn-loading::after {
+  content: '';
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  top: 50%;
+  left: 50%;
+  margin-top: -0.5rem;
+  margin-left: -0.5rem;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: btn-spinner 0.75s linear infinite;
+}
+
+.btn-loading.btn-primary::after,
+.btn-loading.btn-success::after,
+.btn-loading.btn-danger::after {
+  border-color: var(--color-white);
+  border-right-color: transparent;
+}
+
+@keyframes btn-spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Action Buttons Container ---------- */
+.btn-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.btn-actions.centered {
+  justify-content: center;
+}
+
+.btn-actions.right {
+  justify-content: flex-end;
+}
+
+/* ---------- Floating Action Button ---------- */
+.btn-fab {
+  position: fixed;
+  bottom: var(--spacing-xl);
+  right: var(--spacing-xl);
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-lg);
+  z-index: 50;
+}
+
+.btn-fab:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-xl);
+}

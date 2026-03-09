@@ -1,0 +1,410 @@
+/* ============================================
+   Flight Reservation System - Tables Stylesheet
+   ============================================ */
+
+/* ---------- Base Table ---------- */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+  background-color: var(--color-white);
+}
+
+.table th,
+.table td {
+  padding: 0.875rem 1rem;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--color-gray-700);
+  background-color: var(--color-gray-50);
+  text-transform: uppercase;
+  font-size: var(--font-size-xs);
+  letter-spacing: 0.05em;
+}
+
+.table tbody tr:hover {
+  background-color: var(--color-gray-50);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---------- Table Variants ---------- */
+.table-bordered {
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid var(--color-gray-200);
+}
+
+.table-striped tbody tr:nth-child(odd) {
+  background-color: var(--color-gray-50);
+}
+
+.table-striped tbody tr:nth-child(odd):hover {
+  background-color: var(--color-gray-100);
+}
+
+/* ---------- Table Container (for responsiveness) ---------- */
+.table-container {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.table-container .table {
+  margin-bottom: 0;
+}
+
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---------- Flight Results Table ---------- */
+.flight-results {
+  margin-top: var(--spacing-xl);
+}
+
+.flight-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.flight-results-title {
+  font-size: var(--font-size-xl);
+  margin-bottom: 0;
+}
+
+.flight-results-count {
+  color: var(--color-gray-500);
+  font-size: var(--font-size-sm);
+}
+
+/* ---------- Flight Card (Alternative to Table) ---------- */
+.flight-card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-lg);
+  transition: box-shadow var(--transition-fast);
+}
+
+.flight-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.flight-card-route {
+  flex: 1;
+  min-width: 200px;
+}
+
+.flight-card-cities {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.flight-card-arrow {
+  color: var(--color-gray-400);
+}
+
+.flight-card-number {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+  margin-top: var(--spacing-xs);
+}
+
+.flight-card-time {
+  flex: 0 0 auto;
+  text-align: center;
+  min-width: 120px;
+}
+
+.flight-card-time-value {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.flight-card-time-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray-500);
+  text-transform: uppercase;
+}
+
+.flight-card-duration {
+  flex: 0 0 auto;
+  text-align: center;
+  padding: 0 var(--spacing-lg);
+}
+
+.flight-card-duration-value {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-gray-600);
+}
+
+.flight-card-duration-line {
+  width: 80px;
+  height: 2px;
+  background-color: var(--color-gray-300);
+  margin: var(--spacing-xs) 0;
+  position: relative;
+}
+
+.flight-card-duration-line::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 4px solid transparent;
+  border-left-color: var(--color-gray-300);
+}
+
+.flight-card-price {
+  flex: 0 0 auto;
+  text-align: right;
+  min-width: 100px;
+}
+
+.flight-card-price-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-success);
+}
+
+.flight-card-price-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray-500);
+}
+
+.flight-card-action {
+  flex: 0 0 auto;
+}
+
+/* ---------- Seats Available Badge ---------- */
+.seats-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: 0.25rem 0.625rem;
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  border-radius: var(--radius-full);
+}
+
+.seats-badge-available {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.seats-badge-limited {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.seats-badge-full {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* ---------- Booking Table ---------- */
+.booking-table th:last-child,
+.booking-table td:last-child {
+  text-align: center;
+}
+
+/* ---------- Status Badges ---------- */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.status-confirmed {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.status-completed {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+/* ---------- Empty State ---------- */
+.table-empty {
+  text-align: center;
+  padding: var(--spacing-2xl);
+  color: var(--color-gray-500);
+}
+
+.table-empty-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+  opacity: 0.5;
+}
+
+.table-empty-text {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-sm);
+}
+
+.table-empty-subtext {
+  font-size: var(--font-size-sm);
+}
+
+/* ---------- Table Actions ---------- */
+.table-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  justify-content: center;
+}
+
+.table-action-btn {
+  padding: 0.375rem 0.625rem;
+  font-size: var(--font-size-xs);
+}
+
+/* ---------- Sortable Headers ---------- */
+.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sortable:hover {
+  background-color: var(--color-gray-100);
+}
+
+.sortable::after {
+  content: '';
+  display: inline-block;
+  width: 0;
+  height: 0;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid var(--color-gray-400);
+}
+
+.sortable.asc::after {
+  border-top: none;
+  border-bottom: 4px solid var(--color-primary);
+}
+
+.sortable.desc::after {
+  border-top: 4px solid var(--color-primary);
+}
+
+/* ---------- Pagination ---------- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-md);
+}
+
+.pagination-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.pagination-btn:hover:not(.disabled):not(.active) {
+  background-color: var(--color-gray-100);
+  border-color: var(--color-gray-400);
+}
+
+.pagination-btn.active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.pagination-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+  margin: 0 var(--spacing-md);
+}
+
+/* ---------- Responsive Table ---------- */
+@media (max-width: 768px) {
+  .table-responsive {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+  
+  .flight-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .flight-card-route,
+  .flight-card-time,
+  .flight-card-price {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .flight-card-action {
+    width: 100%;
+  }
+  
+  .flight-card-action .btn {
+    width: 100%;
+  }
+}
